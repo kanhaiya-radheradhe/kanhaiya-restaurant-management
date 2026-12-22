@@ -6,132 +6,98 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kanhaiya Software</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f3f7fc;
-  color: #183153;
-}
-header {
-  background: #1261b5;
-  color: white;
-  padding: 22px 18px;
-  border-radius: 0 0 18px 18px;
-}
-header h2 {
-  margin: 0;
-  font-size: 23px;
-}
-header p {
-  margin-bottom: 0;
-  font-size: 13px;
-}
-main {
-  padding: 18px;
-}
-.welcome {
-  font-size: 19px;
-  font-weight: bold;
-  margin-bottom: 5px;
-}
-.subtitle {
-  color: #66758a;
-  font-size: 13px;
-}
-.section-title {
-  margin: 25px 0 12px;
-  font-size: 17px;
-}
-.cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-}
-.card {
-  background: white;
-  padding: 17px 12px;
-  border-radius: 12px;
-  border: 1px solid #e0e9f5;
-}
-.card span {
-  font-size: 24px;
-}
-.card h3 {
-  font-size: 14px;
-  margin: 10px 0 5px;
-}
-.card p {
-  font-size: 12px;
-  color: #718096;
-  margin: 0;
-}
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #718096;
-  font-size: 12px;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f7fc;color:#183153}
+header{background:#1261b5;color:white;padding:20px;border-radius:0 0 18px 18px}
+header h2{margin:0;font-size:24px}
+header p{margin:7px 0 0;font-size:13px}
+main{padding:16px;max-width:1100px;margin:auto}
+.welcome{font-size:19px;font-weight:bold}
+.subtitle{color:#66758a;font-size:13px;margin-top:5px}
+.section-title{margin:24px 0 12px;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:white;padding:16px;border-radius:12px;border:1px solid #dce9f5}
+.card span{font-size:23px;font-weight:bold;color:#1261b5}
+.card h3{font-size:13px;margin:9px 0 0}
+.card p{font-size:12px;color:#718096;margin:5px 0 0}
+.modules{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.module{background:white;border:1px solid #dce9f5;border-radius:12px;padding:16px;text-align:left;color:#183153;font-size:15px;font-weight:bold}
+.module small{display:block;color:#718096;font-weight:normal;margin-top:7px}
+button{cursor:pointer}
+.module:active{background:#e7f2ff}
+.tablebox{background:white;border:1px solid #dce9f5;border-radius:12px;padding:15px;margin-bottom:10px}
+.status{color:#16834a;font-size:12px}
+.action{background:#1261b5;color:white;border:0;padding:12px 17px;border-radius:8px;margin:5px 4px 5px 0}
+.secondary{background:#e6f1ff;color:#1261b5;border:0;padding:12px;border-radius:8px}
+#page{min-height:250px}
+footer{text-align:center;padding:25px;color:#718096;font-size:12px}
+@media(min-width:650px){.cards{grid-template-columns:repeat(4,1fr)}.modules{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
 
 <header>
-  <h2>ᛕꪖꪀꫝꪖ꠸ꪗꪖ</h2>
-  <p>Restaurant Management System</p>
+<h2>ᛕꪖꪀꫝꪖ꠸ꪗꪖ</h2>
+<p>Restaurant Management System</p>
 </header>
 
 <main>
-  <div class="welcome">Welcome, Master Owner!</div>
-  <div class="subtitle">Radhe Radhe Restaurant</div>
+<div id="page">
+<div class="welcome">नमस्ते, Master Owner 👋</div>
+<div class="subtitle">Radhe Radhe Restaurant | Owner Dashboard</div>
 
-  <h3 class="section-title">Dashboard</h3>
+<div class="section-title">आज का कारोबार</div>
+<div class="cards">
+<div class="card"><span>₹0</span><h3>आज की बिक्री</h3><p>Today's Sales</p></div>
+<div class="card"><span>0</span><h3>कुल ऑर्डर</h3><p>Total Orders</p></div>
+<div class="card"><span>₹0</span><h3>आज का खर्च</h3><p>Today's Expenses</p></div>
+<div class="card"><span>₹0</span><h3>अनुमानित लाभ</h3><p>Estimated Profit</p></div>
+</div>
 
-  <div class="cards">
-    <div class="card">
-      <span>📊</span>
-      <h3>Sales Report</h3>
-      <p>View daily sales</p>
-    </div>
+<div class="section-title">रेस्टोरेंट की स्थिति</div>
+<div class="cards">
+<div class="card"><span>35</span><h3>AC Tables</h3><p>कुल 35 टेबल</p></div>
+<div class="card"><span>35</span><h3>Non-AC Tables</h3><p>कुल 35 टेबल</p></div>
+<div class="card"><span>0</span><h3>Pending Orders</h3></div>
+<div class="card"><span>0</span><h3>Ready Orders</h3></div>
+</div>
 
-    <div class="card">
-      <span>🍽️</span>
-      <h3>Orders</h3>
-      <p>Manage all orders</p>
-    </div>
-
-    <div class="card">
-      <span>👨‍🍳</span>
-      <h3>Kitchen</h3>
-      <p>Kitchen management</p>
-    </div>
-
-    <div class="card">
-      <span>👥</span>
-      <h3>Employees</h3>
-      <p>Staff management</p>
-    </div>
-
-    <div class="card">
-      <span>📦</span>
-      <h3>Stock & Purchase</h3>
-      <p>Manage inventory</p>
-    </div>
-
-    <div class="card">
-      <span>💰</span>
-      <h3>Expenses</h3>
-      <p>Manage expenses</p>
-    </div>
-  </div>
+<div class="section-title">सॉफ्टवेयर मॉड्यूल</div>
+<div class="modules">
+<button class="module" onclick="show('orders')">🧾 Orders<small>ऑर्डर मैनेजमेंट</small></button>
+<button class="module" onclick="show('tables')">🪑 Tables<small>टेबल मैनेजमेंट</small></button>
+<button class="module" onclick="show('menu')">🍽️ Menu<small>मेन्यू और कीमतें</small></button>
+<button class="module" onclick="show('kitchen')">👨‍🍳 Kitchen<small>किचन मैनेजमेंट</small></button>
+<button class="module" onclick="show('employees')">👥 Employees<small>कर्मचारी मैनेजमेंट</small></button>
+<button class="module" onclick="show('stock')">📦 Stock<small>खरीद और स्टॉक</small></button>
+<button class="module" onclick="show('expenses')">💰 Expenses<small>खर्च का हिसाब</small></button>
+<button class="module" onclick="show('reports')">📊 Reports<small>बिक्री और रिपोर्ट</small></button>
+<button class="module" onclick="show('settings')">⚙️ Settings<small>सॉफ्टवेयर सेटिंग</small></button>
+</div>
+</div>
 </main>
 
-<footer>
-  © 2026 Kanhaiya Software
-  <br>All Rights Reserved
-</footer>
+<footer>ᛕꪖꪀꫝꪖ꠸ꪗꪖ Software © 2026<br>Radhe Radhe Restaurant</footer>
 
+<script>
+function show(name){
+const pages={
+orders:["ऑर्डर मैनेजमेंट","यहाँ सभी नए और पुराने ऑर्डर दिखेंगे।","ऑर्डर अभी उपलब्ध नहीं हैं।"],
+tables:["टेबल मैनेजमेंट","AC और Non-AC टेबल की स्थिति।","कुल 70 टेबल निर्धारित हैं।"],
+menu:["मेन्यू मैनेजमेंट","रेस्टोरेंट के खाने और कीमतों का प्रबंधन।","मेन्यू जोड़ने की सुविधा अगले चरण में बनेगी।"],
+kitchen:["किचन मैनेजमेंट","Pending, Preparing और Ready ऑर्डर।","अभी कोई ऑर्डर नहीं है।"],
+employees:["कर्मचारी मैनेजमेंट","कर्मचारी, वेतन और हाजिरी।","कर्मचारी रिकॉर्ड अगले चरण में जोड़ेंगे।"],
+stock:["Purchase & Stock","सप्लायर, खरीद और स्टॉक।","स्टॉक रिकॉर्ड अभी खाली है।"],
+expenses:["Expense Management","रेस्टोरेंट के खर्च का हिसाब।","अभी कोई खर्च दर्ज नहीं है।"],
+reports:["Reports","बिक्री और कारोबार की रिपोर्ट।","रिपोर्ट के लिए डेटा जोड़ा जाना बाकी है।"],
+settings:["Settings","सॉफ्टवेयर की सेटिंग।","Owner Settings अगले चरण में जोड़ेंगे।"]
+};
+let p=pages[name];
+document.getElementById("page").innerHTML=
+'<button class="secondary" onclick="location.reload()">← Dashboard</button>'+
+'<h2>'+p[0]+'</h2><p>'+p[1]+'</p>'+
+'<div class="tablebox">'+p[2]+'</div>';
+}
+</script>
 </body>
 </html>
