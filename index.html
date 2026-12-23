@@ -4,99 +4,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kanhaiya Software</title>
+<title>Kanhaiya Restaurant Management</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f3f7fc;color:#183153}
-header{background:#1261b5;color:white;padding:20px;border-radius:0 0 18px 18px}
-header h2{margin:0;font-size:24px}
-header p{margin:7px 0 0;font-size:13px}
-main{padding:16px;max-width:1100px;margin:auto}
-.welcome{font-size:19px;font-weight:bold}
-.subtitle{color:#66758a;font-size:13px;margin-top:5px}
-.section-title{margin:24px 0 12px;font-size:17px}
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.card{background:white;padding:16px;border-radius:12px;border:1px solid #dce9f5}
-.card span{font-size:23px;font-weight:bold;color:#1261b5}
-.card h3{font-size:13px;margin:9px 0 0}
-.card p{font-size:12px;color:#718096;margin:5px 0 0}
-.modules{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.module{background:white;border:1px solid #dce9f5;border-radius:12px;padding:16px;text-align:left;color:#183153;font-size:15px;font-weight:bold}
-.module small{display:block;color:#718096;font-weight:normal;margin-top:7px}
-button{cursor:pointer}
+body{margin:0;font-family:Arial,sans-serif;background:#f2f5fb;color:#183153}
+header{background:#1261b5;color:white;padding:20px}
+header h2{margin:0;font-size:25px}
+header p{margin:6px 0 0}
+main{max-width:1200px;margin:auto;padding:18px}
+.welcome{font-size:22px;font-weight:bold;margin:8px 0}
+.sub{color:#66758b;margin-bottom:22px}
+.section{font-size:18px;font-weight:bold;margin:24px 0 12px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.card{background:white;padding:18px;border-radius:12px;border:1px solid #dce5f5}
+.card span{font-size:25px;font-weight:bold;color:#1261b5}
+.card h3{font-size:14px;margin:9px 0}
+.card p{font-size:12px;color:#718096;margin:0}
+.modules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+button{cursor:pointer;font-size:15px}
+.module{background:white;border:1px solid #dce5f5;border-radius:12px;padding:18px;text-align:left;color:#183153;width:100%;font-weight:bold}
+.module small{display:block;color:#718096;margin-top:7px;font-weight:normal}
 .module:active{background:#e7f2ff}
-.tablebox{background:white;border:1px solid #dce9f5;border-radius:12px;padding:15px;margin-bottom:10px}
-.status{color:#16834a;font-size:12px}
-.action{background:#1261b5;color:white;border:0;padding:12px 17px;border-radius:8px;margin:5px 4px 5px 0}
-.secondary{background:#e6f1ff;color:#1261b5;border:0;padding:12px;border-radius:8px}
-#page{min-height:250px}
+.panel{background:white;border-radius:12px;padding:18px;margin-top:18px;min-height:100px}
+.panel button{background:#1261b5;color:white;border:0;padding:10px 16px;border-radius:7px}
+.status{color:#16834a;font-size:13px}
 footer{text-align:center;padding:25px;color:#718096;font-size:12px}
-@media(min-width:650px){.cards{grid-template-columns:repeat(4,1fr)}.modules{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){
+.cards{grid-template-columns:repeat(2,1fr)}
+.modules{grid-template-columns:repeat(2,1fr)}
+main{padding:12px}
+header h2{font-size:21px}
+}
+@media(max-width:380px){
+.modules{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
-
 <header>
 <h2>ᛕꪖꪀꫝꪖ꠸ꪗꪖ</h2>
 <p>Restaurant Management System</p>
 </header>
 
 <main>
-<div id="page">
-<div class="welcome">नमस्ते, Master Owner 👋</div>
-<div class="subtitle">Radhe Radhe Restaurant | Owner Dashboard</div>
+<div class="welcome">नमस्ते, Master Owner 👑</div>
+<div class="sub">Radhe Radhe Restaurant | Owner Dashboard</div>
 
-<div class="section-title">आज का कारोबार</div>
+<div class="section">आज का कारोबार</div>
 <div class="cards">
 <div class="card"><span>₹0</span><h3>आज की बिक्री</h3><p>Today's Sales</p></div>
 <div class="card"><span>0</span><h3>कुल ऑर्डर</h3><p>Total Orders</p></div>
-<div class="card"><span>₹0</span><h3>आज का खर्च</h3><p>Today's Expenses</p></div>
+<div class="card"><span>₹0</span><h3>कुल खर्च</h3><p>Today's Expenses</p></div>
 <div class="card"><span>₹0</span><h3>अनुमानित लाभ</h3><p>Estimated Profit</p></div>
 </div>
 
-<div class="section-title">रेस्टोरेंट की स्थिति</div>
+<div class="section">रेस्टोरेंट की स्थिति</div>
 <div class="cards">
 <div class="card"><span>35</span><h3>AC Tables</h3><p>कुल 35 टेबल</p></div>
 <div class="card"><span>35</span><h3>Non-AC Tables</h3><p>कुल 35 टेबल</p></div>
-<div class="card"><span>0</span><h3>Pending Orders</h3></div>
-<div class="card"><span>0</span><h3>Ready Orders</h3></div>
+<div class="card"><span>0</span><h3>Pending Orders</h3><p>आने वाले ऑर्डर</p></div>
+<div class="card"><span>0</span><h3>Ready Orders</h3><p>तैयार ऑर्डर</p></div>
 </div>
 
-<div class="section-title">सॉफ्टवेयर मॉड्यूल</div>
+<div class="section">सॉफ्टवेयर मॉड्यूल</div>
 <div class="modules">
-<button class="module" onclick="show('orders')">🧾 Orders<small>ऑर्डर मैनेजमेंट</small></button>
+<button class="module" onclick="show('orders')">🛎️ Orders<small>ऑर्डर मैनेजमेंट</small></button>
 <button class="module" onclick="show('tables')">🪑 Tables<small>टेबल मैनेजमेंट</small></button>
 <button class="module" onclick="show('menu')">🍽️ Menu<small>मेन्यू और कीमतें</small></button>
-<button class="module" onclick="show('kitchen')">👨‍🍳 Kitchen<small>किचन मैनेजमेंट</small></button>
-<button class="module" onclick="show('employees')">👥 Employees<small>कर्मचारी मैनेजमेंट</small></button>
-<button class="module" onclick="show('stock')">📦 Stock<small>खरीद और स्टॉक</small></button>
+<button class="module" onclick="show('kitchen')">👨‍🍳 Kitchen<small>किचन ऑर्डर</small></button>
+<button class="module" onclick="show('waiter')">🧑‍💼 Waiter<small>वेटर मैनेजमेंट</small></button>
+<button class="module" onclick="show('employee')">👥 Employees<small>कर्मचारी और हाजिरी</small></button>
+<button class="module" onclick="show('purchase')">📦 Purchase & Stock<small>खरीद और स्टॉक</small></button>
 <button class="module" onclick="show('expenses')">💰 Expenses<small>खर्च का हिसाब</small></button>
-<button class="module" onclick="show('reports')">📊 Reports<small>बिक्री और रिपोर्ट</small></button>
+<button class="module" onclick="show('customers')">👤 Customers<small>ग्राहक और शिकायतें</small></button>
+<button class="module" onclick="show('reports')">📊 Reports<small>दैनिक और मासिक रिपोर्ट</small></button>
+<button class="module" onclick="show('billing')">🧾 Billing<small>बिल और भुगतान</small></button>
 <button class="module" onclick="show('settings')">⚙️ Settings<small>सॉफ्टवेयर सेटिंग</small></button>
 </div>
+
+<div class="panel" id="panel">
+<h3>Owner Dashboard</h3>
+<p>ᛕꪖꪀꫝꪖ꠸ꪗꪖ Software में आपका स्वागत है।</p>
+<p class="status">Dashboard तैयार है।</p>
 </div>
 </main>
 
-<footer>ᛕꪖꪀꫝꪖ꠸ꪗꪖ Software © 2026<br>Radhe Radhe Restaurant</footer>
+<footer>ᛕꪖꪀꫝꪖ꠸ꪗꪖ | Radhe Radhe Restaurant<br>Owner Control Panel</footer>
 
 <script>
 function show(name){
-const pages={
-orders:["ऑर्डर मैनेजमेंट","यहाँ सभी नए और पुराने ऑर्डर दिखेंगे।","ऑर्डर अभी उपलब्ध नहीं हैं।"],
-tables:["टेबल मैनेजमेंट","AC और Non-AC टेबल की स्थिति।","कुल 70 टेबल निर्धारित हैं।"],
-menu:["मेन्यू मैनेजमेंट","रेस्टोरेंट के खाने और कीमतों का प्रबंधन।","मेन्यू जोड़ने की सुविधा अगले चरण में बनेगी।"],
-kitchen:["किचन मैनेजमेंट","Pending, Preparing और Ready ऑर्डर।","अभी कोई ऑर्डर नहीं है।"],
-employees:["कर्मचारी मैनेजमेंट","कर्मचारी, वेतन और हाजिरी।","कर्मचारी रिकॉर्ड अगले चरण में जोड़ेंगे।"],
-stock:["Purchase & Stock","सप्लायर, खरीद और स्टॉक।","स्टॉक रिकॉर्ड अभी खाली है।"],
-expenses:["Expense Management","रेस्टोरेंट के खर्च का हिसाब।","अभी कोई खर्च दर्ज नहीं है।"],
-reports:["Reports","बिक्री और कारोबार की रिपोर्ट।","रिपोर्ट के लिए डेटा जोड़ा जाना बाकी है।"],
-settings:["Settings","सॉफ्टवेयर की सेटिंग।","Owner Settings अगले चरण में जोड़ेंगे।"]
+const titles={
+orders:"ऑर्डर मैनेजमेंट",
+tables:"टेबल मैनेजमेंट",
+menu:"मेन्यू मैनेजमेंट",
+kitchen:"किचन मैनेजमेंट",
+waiter:"वेटर मैनेजमेंट",
+employee:"कर्मचारी मैनेजमेंट",
+purchase:"खरीद और स्टॉक",
+expenses:"खर्च मैनेजमेंट",
+customers:"ग्राहक मैनेजमेंट",
+reports:"रिपोर्ट्स",
+billing:"बिलिंग मैनेजमेंट",
+settings:"सॉफ्टवेयर सेटिंग"
 };
-let p=pages[name];
-document.getElementById("page").innerHTML=
-'<button class="secondary" onclick="location.reload()">← Dashboard</button>'+
-'<h2>'+p[0]+'</h2><p>'+p[1]+'</p>'+
-'<div class="tablebox">'+p[2]+'</div>';
+document.getElementById("panel").innerHTML=
+"<h3>"+titles[name]+"</h3><p>यह मॉड्यूल अगले चरण में तैयार किया जाएगा।</p><button onclick=\"location.reload()\">Dashboard पर वापस जाएँ</button>";
 }
 </script>
 </body>
